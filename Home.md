@@ -20,7 +20,7 @@ function myFunction(optional)
     
     /*
         Explanation:
-        Variable "which" will take the value optional if it is not false or
+        Variable "which" will take the value "optional" if it is not false or
         else the value of "myDefaultValue"
     */
     console.log(which);
