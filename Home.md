@@ -48,6 +48,9 @@ The user interaction part should look like the content as seen below by starting
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-different-use-of-OR-/blob/master/wiki_images/Figure1.png)
 
-To use the project just download the files and execute "**index.html**". Note that all files(folder "**wiki_images**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
+* One of radio 🅱️uttons "_EVEN_", "_NONE_" or "_UNEVEN_" would have to be selected to set a bet
+* 🅱️ utton "_START_" should check if the bet was correct
+* Beneath "_START_" the text "Result" would be changed after "_START_" is pressed 
+* If no bet is set then there should be poping up an error message
 
-STILL IN WORK!
+To use the project just download the files and execute "**index.html**". Note that all files(folder "**wiki_images**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
